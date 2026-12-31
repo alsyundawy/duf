@@ -1,6 +1,6 @@
 module github.com/muesli/duf
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/IGLOU-EU/go-wildcard v1.0.3
@@ -21,5 +21,5 @@ require (
 	github.com/lucasb-eyer/go-colorful v1.2.0 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
